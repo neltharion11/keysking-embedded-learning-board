@@ -1,0 +1,29 @@
+# Build output
+build/
+
+# STM32CubeMX scratch
+mx.scratch
+
+# IDE files
+.vscode/
+.settings/
+.idea/
+
+# Compiled files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.su
+*.lst
+
+# Editor temp files
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store

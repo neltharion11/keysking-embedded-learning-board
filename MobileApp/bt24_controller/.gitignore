@@ -1,0 +1,10 @@
+.dart_tool/
+.idea/
+.metadata
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+ios/Pods/
+ios/.symlinks/
+pubspec.lock
