@@ -1,6 +1,6 @@
 /* ========================================================================== */
 /* 文件: app_main.c                                                           */
-/* 项目: codex_stm — 基于 STM32F103C8T6(Blue Pill) 的代码学习项目             */
+/* 项目: keysking_project — 基于 STM32F103C8T6(Blue Pill) 的代码学习项目      */
 /* 主频: 72MHz (HSE 8MHz 外部晶振, PLL 9倍频)                                */
 /* 架构: 超级循环 (Super Loop) 架构                                           */
 /*                                                                            */
@@ -400,13 +400,13 @@ void App_Init(void)
   {
     oled_ready = 1U;
     CH1116_Clear(&oled);                                     /* 清屏 */
-    CH1116_DrawString(&oled, 0, 0, "codex_stm", CH1116_COLOR_WHITE);  /* 显示项目名 */
+    CH1116_DrawString(&oled, 0, 0, "keysking_project", CH1116_COLOR_WHITE);  /* 显示项目名 */
     CH1116_DrawString(&oled, 0, 10, "OLED ready", CH1116_COLOR_WHITE); /* 显示就绪 */
     CH1116_UpdateScreen(&oled);                              /* 刷新显示 */
   }
 
   /* ---- 第 6 步: 打印初始化信息到调试串口 ---- */
-  DebugPrint("\r\ncodex_stm boot ok\r\n");
+  DebugPrint("\r\nkeysking_project boot ok\r\n");
   DebugPrint("USART2 idle interrupt reception enabled\r\n");
   DebugPrintf("AHT20: %s\r\n", aht20_ready ? "ready" : "not ready");
   DebugPrintf("BT24: ready on USART3 %s 9600 8N1 DMA\r\n", GetBt24RoleName(&bt24));
