@@ -1,6 +1,10 @@
 # codex_stm — STM32F103C8T6 多功能开发板学习项目
 
 > 一个基于 STM32F103C8T6 (Blue Pill) 的多功能嵌入式项目，集成了 9 种 BSP 外设驱动，支持蓝牙无线控制与串口调试，适合 STM32 入门学习和原型验证。
+>
+> 🎉 感谢 [**Keysking**](https://space.bilibili.com/6100925) 制作的优质开发板及配套文档，本项目的硬件平台正是基于 keysking 开发板搭建。
+>
+> 📚 开发板详细文档请访问：**[docs.keysking.com](https://docs.keysking.com)**
 
 ---
 
